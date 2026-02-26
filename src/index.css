@@ -1,0 +1,286 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Arial Rounded MT", sans-serif;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.app {
+  min-height: 100vh;
+  background: #FF8E8E;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* KÖZÉPRE IGAZÍTOTT FŐ RÉSZ */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 120px 20px 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.content-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.form label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 22px;
+  color: white;
+  font-weight: bold;
+  gap: 20px;
+}
+
+.form input,
+.form select {
+  width: 350px;
+  padding: 8px 12px;
+  border-radius: 18px;
+  border: none;
+}
+
+.form select {
+  background: #ff5c5c;
+  color: white;
+  font-weight: bold;
+}
+
+.btn1 {
+  margin-top: 20px;
+  padding: 12px 32px;
+  border-radius: 30px;
+  border: none;
+  background: #ff5c5c;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: center;
+}
+
+/* JÁTÉKOK */
+.games {
+  text-align: center;
+  max-width: 500px;
+}
+
+.games h3 {
+  margin-bottom: 30px;
+  font-size: 22px;
+  color: black;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+.game {
+  width: 150px;
+  background-image: url("./src/kepek/magyar_kartya-e1640775461287.jpg");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: soft-light;
+  background-color: #ffd6dc;
+  color: black;
+  border: none;
+  border-radius: 22px;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.game:hover {
+  transform: translateY(-2px);
+}
+
+.game.active {
+  background: #ff3b3b;
+  color: white;
+}
+
+/* SAROK DÍSZEK */
+.sarok {
+  position: absolute;
+  width: 180px;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.9;
+}
+
+.bal-felso {
+  top: 0;
+  left: 0;
+  margin: 5px;
+}
+
+.jobb-felso {
+  top: 0;
+  right: 0;
+  margin: 5px;
+}
+
+.bal-also {
+  bottom: 0;
+  left: 0;
+  margin: 5px;
+}
+
+.jobb-also {
+  bottom: 0;
+  right: 0;
+  margin: 5px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .content-wrapper {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .games-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBIL */
+@media (max-width: 600px) {
+  .form label {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .form input,
+  .form select {
+    width: 100%;
+  }
+
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .game {
+    width: 100%;
+  }
+
+  .sarok {
+    width: 110px;
+    opacity: 0.6;
+  }
+}
+
+.kep2 {
+  margin-left: 180px;
+  width: 50px;
+  height: 50px;
+}
+
+.label2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px;
+  font-size: 30px;
+  color: black;
+  font-weight: bold;
+  background: #ff3b3b;
+  border-radius: 90px;
+  padding: 10px;
+}
+
+.btn2 {
+  height: 60px;
+  width: 550px;
+  margin: 20px;
+  padding: 12px 32px;
+  border-radius: 30px;
+  border: none;
+  background: #ff3b3b;
+  color: white;
+  font-weight: bold;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.btn3 {
+  height: 60px;
+  width: 550px;
+  margin: 35px;
+  padding: 12px 32px;
+  border-radius: 30px;
+  border: none;
+  background: #ff3b3b;
+  color: white;
+  font-weight: bold;
+  font-size: 25px;
+  cursor: pointer;
+}
+.birth-row {
+  display: flex;
+  gap: 10px;
+}
+
+.birth-row input {
+  text-align: center;
+  width: 180px;
+}
+
+.hiba_uzi{
+  background-color: #ff3b3b;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+.jo_uzi{
+  background-color: green;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+.cim{
+  color: white;
+  text-align: center;
+  font-weight:700
+}
+
+.vonal{
+  margin: 10px;
+  background-color:#ff5c5c;
+  height: 10px;
+  width: 100%;
+}
